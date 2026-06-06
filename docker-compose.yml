@@ -1,0 +1,10 @@
+services:
+  ais-collision:
+    build: .
+    image: adrijus0/ais-collision-detection:latest
+    volumes:
+      - ./Data:/app/data
+      - ./output:/app/output
+    mem_limit: 8g
+    environment:
+      - PYTHONUNBUFFERED=1
